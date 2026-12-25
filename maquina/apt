@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "Esta máquina de treino não tem internet. Os programas que os roteiros usam já estão instalados."

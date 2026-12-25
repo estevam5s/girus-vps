@@ -1,0 +1,6 @@
+node_modules/
+.env*
+web/publico/app.js
+web/publico/estilo.css
+._*
+.DS_Store
