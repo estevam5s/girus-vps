@@ -1,0 +1,4 @@
+PS1='\[\e[38;5;120m\]\u@girus\[\e[0m\]:\[\e[38;5;75m\]\w\[\e[0m\]\$ '
+export LANG=pt_BR.UTF-8 EDITOR=nano GOFLAGS=-mod=mod GOTELEMETRY=off GOTOOLCHAIN=local
+alias ls='ls --color=auto' ll='ls -la' grep='grep --color=auto'
+HISTSIZE=2000
